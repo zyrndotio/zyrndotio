@@ -1,56 +1,67 @@
 <p align="center">
-  <a href="https://zyrndotio.neocities.org">
-    <img src="https://raw.githubusercontent.com/zyrndotio/zyrndotio/main/assets/Screenshot%202026-09-08%20231707.png" width="100%" alt="Zyrn developer portfolio banner" />
+  <a href="https://github.com/Zyrndotio">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hey%2C%20i'm%20zyrn!" alt="Hey, i&#39;m zyrn!" />
   </a>
 </p>
 
-<h1 align="center">Hi, I’m Zyrn (Zi-ren)</h1>
-
 <p align="center">
-  <strong>Student developer building systems software, developer tools, and thoughtful interfaces.</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=595&height=44&lines=Artist%20%26%20Developer;artist%20%C2%B7%20developer%20%C2%B7%20occasional%20gamer" alt="Typing headlines" />
 </p>
 
-<p align="center">
-  <a href="https://zyrndotio.neocities.org">Portfolio</a> ·
-  <a href="https://github.com/zyrndotio">GitHub</a>
+### About Me
+
+Heyy! I'm Zyrn, an artist and developer who likes making things and exploring new ideas. I spend most of my time designing interfaces, and working on frontend projects. When i'm not coding, I'm probably creating art, listening to music, or even playing something. Just a guy with too many ideas and a playlist for every occasion
+
+&nbsp;Pronouns: **He/him**
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
-## About me
+### 🔗 Connect With Me
 
-I’m a self-taught developer with 4+ years of hands-on programming experience. I learn by shipping: turning ideas into working software, investigating failures, and improving the design until the result is useful and understandable.
+<p align="left">
+  <a href="https://x.com/zyrndotio"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/zyrndotio"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://dev.to/zyrndotio"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
+  <a href="mailto:zyrndotio@outlook.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-My main interests are **systems programming**, **developer tools**, **programming languages**, **Windows software**, and **React/TypeScript interfaces**. I also care about visual design, documentation, testing, and the small details that make software feel dependable.
-
-I’m currently building in public and looking for opportunities to contribute to serious open-source projects, learn from experienced engineers, and work on software that helps people.
-
-## Selected projects
-
-| Project | Description |
-| --- | --- |
-| [**Vortex**](https://github.com/zyrndotio/Vortex) | A cross-platform, object-oriented shell in C#/.NET 9 with a native object pipeline, PowerShell-style aliases, and live process monitoring. |
-| [**Vel**](https://github.com/zyrndotio/Vel) | A readable systems programming language with a portable C++23 frontend and x86-64 Linux/macOS backends. |
-| [**Velari**](https://github.com/zyrndotio/Velari) | A Rust-based programming-language and compiler foundation for safe, cross-platform native desktop applications. |
-| [**Zyrn UI**](https://github.com/zyrndotio/Zyrn-UI) | A React + TypeScript component library built around an ink-and-paper, woodblock-inspired design system. |
-| [**LightScanner**](https://github.com/zyrndotio/LightScanner) | A lightweight Windows GUI controller for ELK-BLEDOM-compatible Bluetooth LED lights. |
-| [**Kairo Themes**](https://github.com/zyrndotio/Kairo--Themes) | A Visual Studio Code theme extension with dark and light workspace themes. |
-
-## Technology
-
-**Languages:** C#, C++, Rust, TypeScript, JavaScript, Python, Go, Kotlin, Lua, HTML, CSS, and SQL
-
-**Tools and frameworks:** .NET, React, Vite, CMake, NASM, PyQt6, Git, GitHub, VS Code, and Figma
-
-## What I’m looking for
-
-I’m interested in open-source collaboration, internships, mentorship, and junior opportunities involving systems software, developer tooling, full-stack applications, or frontend engineering.
-
-## Connect
-
-- **Primary website:** [zyrndotio.neocities.org](https://zyrndotio.neocities.org)
-- **Alternate website:** [zyrndotio.nekoweb.org](https://zyrndotio.nekoweb.org)
-- **GitHub:** [@zyrndotio](https://github.com/zyrndotio)
-- **Open-source work:** [View my public repositories](https://github.com/zyrndotio?tab=repositories)
+### 📊 GitHub Stats
 
 <p align="center">
-  <sub>Building carefully, learning in public, and contributing one useful change at a time.</sub>
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Zyrndotio&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Zyrndotio&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
+
+### 💭 Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+</p>
+
+---
+<p align="center"><i>⭐️ From <a href="https://github.com/Zyrndotio">Zyrndotio</a></i></p>

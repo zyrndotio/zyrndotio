@@ -53,6 +53,6 @@ Heyy! I'm Zyrn, an artist and developer who likes making things and exploring ne
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Zyrndotio&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Zyrndotio&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=zyrndotio&show_icons=true&theme=tokyonight&title_color=00ff00&icon_color=00ff00&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=zyrndotio&layout=compact&theme=tokyonight&title_color=00ff00&icon_color=00ff00&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>

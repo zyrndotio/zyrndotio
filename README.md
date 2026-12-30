@@ -1,14 +1,14 @@
 
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/zyrndotio](https://github.com/zyrndotio)">
-&#x20;   \<img src="[https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hey%2C%20i](https://capsule-render.vercel.app/api?type=transparent\&fontColor=2ea043\&fontSize=54\&height=90\&width=538\&text=Hey%2C%20i)'m%20zyrn!" alt="Hey, i'm zyrn!" />
+<p align="center">
+&#x20; <a href="[https://github.com/zyrndotio](https://github.com/zyrndotio)">
+&#x20;   <img src="[https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hey%2C%20i](https://capsule-render.vercel.app/api?type=transparent\&fontColor=2ea043\&fontSize=54\&height=90\&width=538\&text=Hey%2C%20i)'m%20zyrn!" alt="Hey, i'm zyrn!" />
 &#x20; \</a>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=595&height=44&lines=Artist%20%26%20Developer;artist%20%C2%B7%20developer%20%C2%B7%20occasional%20gamer](https://readme-typing-svg.demolab.com?font=Caveat\&weight=600\&size=26\&pause=1000\&color=a371f7\&center=true\&vCenter=true\&width=595\&height=44\&lines=Artist%20%26%20Developer;artist%20%C2%B7%20developer%20%C2%B7%20occasional%20gamer)" alt="Typing headlines" />
-\</p>
+</p>
 
 ### About Me
 
